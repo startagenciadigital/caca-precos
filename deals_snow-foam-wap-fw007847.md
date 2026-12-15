@@ -72,3 +72,4 @@
 | 2026-12-13 00:54:42 | R$ 219.90 | Amazon Brasil | [Canhão de Espuma WAP Snow Foam, M22 Pino 14, 1 Litro](https://www.amazon.com.br/Canh%C3%A3o-Espuma-Snow-Lavadoras-WAP/dp/B088JVC1HF) | Searching... |
 | 2026-12-14 00:12:21 | R$ 94.90 | Amazon Brasil | [Canhão Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa](https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W) | TARGET MET! |
 | 2026-12-15 06:28:14 | R$ 94.90 | Amazon Brasil | [Canhão Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa](https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W) | TARGET MET! |
+| 2026-12-15 12:11:32 | R$ 94.90 | Amazon Brasil | [Canhão Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa](https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W) | TARGET MET! |

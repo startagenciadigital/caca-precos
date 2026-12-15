@@ -1,0 +1,5 @@
+# Protetor Solar Sundown Praia e Piscina FPS50 200ml Price Tracker
+
+| Date (UTC-3) | Best Price | Retailer | Details / Link | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 12:11:46 | R$ 31.37 | Amazon Brasil | [NIVEA SUN Protetor Solar Protect &amp; Hidrata FPS 50 125ml, Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar Corporal e Facial](https://www.amazon.com.br/Protetor-Solar-Nivea-Light-Feeling/dp/B079VSCRZV) | TARGET MET! |
