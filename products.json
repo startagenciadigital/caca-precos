@@ -140,7 +140,7 @@
   },
   {
     "id": "microfone-de-lapela-sem-fio-hollyland-lark-m2-combo-usb-c-lightning-e-camera",
-    "name": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e C\u00e2mera)",
+    "name": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e Câmera)",
     "currency": "BRL",
     "target_price": 500,
     "active": true,
@@ -152,11 +152,11 @@
       "Casas Bahia": "https://www.casasbahia.com.br/?q=Microfone%20de%20Lapela%20Sem%20Fio%20Hollyland%20Lark%20M2%20Combo%20(USB-C%2C%20Lightning%20e%20C%C3%A2mera)"
     },
     "search_queries": {
-      "Mercado Livre": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e C\u00e2mera)",
-      "Google Shopping": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e C\u00e2mera)",
-      "Amazon Brasil": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e C\u00e2mera)",
-      "Magalu": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e C\u00e2mera)",
-      "Casas Bahia": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e C\u00e2mera)"
+      "Mercado Livre": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e Câmera)",
+      "Google Shopping": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e Câmera)",
+      "Amazon Brasil": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e Câmera)",
+      "Magalu": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e Câmera)",
+      "Casas Bahia": "Microfone de Lapela Sem Fio Hollyland Lark M2 Combo (USB-C, Lightning e Câmera)"
     },
     "exclude_keywords": [
       "cabo",
@@ -179,7 +179,7 @@
       "combo",
       "usb",
       "lightning",
-      "c\u00e2mera"
+      "câmera"
     ],
     "profile": "fauzer",
     "required_brand": "Hollyland",
@@ -189,7 +189,7 @@
     "id": "snow-foam-wap-fw007847",
     "name": "Snow Foam Wap fw007847",
     "currency": "BRL",
-    "target_price": 200.0,
+    "target_price": 200,
     "active": true,
     "stores": {
       "Mercado Livre": "https://lista.mercadolivre.com.br/Snow%20Foam%20Wap%20fw007847",
@@ -212,7 +212,7 @@
       "case",
       "bag",
       "karcher",
-      "k\u00e4rcher",
+      "kärcher",
       "vonixx",
       "manual",
       "borrifador"
@@ -226,5 +226,27 @@
     "profile": "fauzer",
     "required_brand": "Wap",
     "allow_similar": false
+  },
+  {
+    "id": "protetor-solar-sundown-praia-e-piscina-fps50-200ml",
+    "name": "Protetor Solar Sundown Praia e Piscina FPS50 200ml",
+    "currency": "BRL",
+    "target_price": 40,
+    "active": true,
+    "required_brand": "",
+    "allow_similar": false,
+    "exclude_keywords": [],
+    "relevancy_keywords": [],
+    "stores": {
+      "Mercado Livre": "https://lista.mercadolivre.com.br/Protetor%20Solar%20Sundown%20Praia%20e%20Piscina%20FPS50%20200ml",
+      "Google Shopping": "https://www.google.com/search?tbm=shop&q=Protetor%20Solar%20Sundown%20Praia%20e%20Piscina%20FPS50%20200ml&hl=pt-BR",
+      "Amazon Brasil": "https://www.amazon.com.br/s?k=Protetor%20Solar%20Sundown%20Praia%20e%20Piscina%20FPS50%20200ml"
+    },
+    "search_queries": {
+      "Mercado Livre": "Protetor Solar Sundown Praia e Piscina FPS50 200ml",
+      "Google Shopping": "Protetor Solar Sundown Praia e Piscina FPS50 200ml",
+      "Amazon Brasil": "Protetor Solar Sundown Praia e Piscina FPS50 200ml"
+    },
+    "profile": "fauzer"
   }
 ]
