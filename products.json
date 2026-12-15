@@ -52,58 +52,6 @@
     "allow_similar": false
   },
   {
-    "id": "yamaha-yc61",
-    "name": "Yamaha YC61",
-    "currency": "USD",
-    "target_price": 1800,
-    "active": false,
-    "exclude_keywords": [
-      "cable",
-      "cord",
-      "magnet",
-      "stand",
-      "case",
-      "bag",
-      "dust cover",
-      "power adapter",
-      "manual",
-      "encoder",
-      "potentiometer",
-      "knob",
-      "pedal",
-      "power supply",
-      "footswitch",
-      "sheet music",
-      "adapter",
-      "dustcover",
-      "gig bag",
-      "gigbag",
-      "flight case",
-      "flightcase"
-    ],
-    "relevancy_keywords": [
-      "yc61",
-      "yc 61"
-    ],
-    "stores": {
-      "eBay": "https://www.ebay.com/sch/i.html?_nkw=yamaha+yc61&_sop=15",
-      "B&H Photo": "https://www.bhphotovideo.com/c/search?Ntt=yamaha+yc61",
-      "Best Buy": "https://www.bestbuy.com/site/searchpage.jsp?st=yamaha+yc61",
-      "Sweetwater": "https://www.sweetwater.com/store/search?s=yamaha+yc61",
-      "Guitar Center": "https://www.guitarcenter.com/search?Ntt=yamaha+yc61"
-    },
-    "search_queries": {
-      "eBay": "yamaha+yc61",
-      "B&H Photo": "yamaha+yc61",
-      "Best Buy": "yamaha+yc61",
-      "Sweetwater": "yamaha+yc61",
-      "Guitar Center": "yamaha+yc61"
-    },
-    "profile": "fauzer",
-    "required_brand": "Yamaha",
-    "allow_similar": false
-  },
-  {
     "id": "pneu-michelin-20555-r16",
     "name": "Pneu Michelin 205/55 R16",
     "currency": "BRL",
