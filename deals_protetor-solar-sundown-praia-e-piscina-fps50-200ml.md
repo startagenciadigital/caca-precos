@@ -4,3 +4,4 @@
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-15 12:11:46 | R$ 31.37 | Amazon Brasil | [NIVEA SUN Protetor Solar Protect &amp; Hidrata FPS 50 125ml, Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar Corporal e Facial](https://www.amazon.com.br/Protetor-Solar-Nivea-Light-Feeling/dp/B079VSCRZV) | TARGET MET! |
 | 2026-12-15 12:14:04 | R$ 31.37 | Amazon Brasil | [NIVEA SUN Protetor Solar Protect &amp; Hidrata FPS 50 125ml, Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar Corporal e Facial](https://www.amazon.com.br/Protetor-Solar-Nivea-Light-Feeling/dp/B079VSCRZV) | TARGET MET! |
+| 2026-12-16 02:34:02 | R$ 28.70 | Amazon Brasil | [Anasol Protetor Solar FPS 30-120 g](https://www.amazon.com.br/Anasol-Protetor-Solar-FPS-30/dp/B0B1VRCZGZ) | TARGET MET! |
