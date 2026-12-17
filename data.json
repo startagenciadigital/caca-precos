@@ -2048,6 +2048,15 @@
           "title": "No items found",
           "link": "N/A",
           "status": "Searching..."
+        },
+        {
+          "date": "2026-12-16 22:43:21",
+          "price_raw": "N/A",
+          "usd_price": null,
+          "retailer": "None",
+          "title": "No items found",
+          "link": "N/A",
+          "status": "Searching..."
         }
       ],
       "profile": "fauzer"
@@ -2885,6 +2894,15 @@
           "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio",
           "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-USB-C/dp/B0HJZJ9MQ3",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-16 22:43:44",
+          "price_raw": "R$ 270.75",
+          "usd_price": 270.75,
+          "retailer": "Amazon Brasil",
+          "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio",
+          "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-USB-C/dp/B0HJZJ9MQ3",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
@@ -3569,6 +3587,15 @@
           "title": "Canh\u00e3o de Espuma WAP Snow Foam, M22 Pino 14, 1 Litro",
           "link": "https://www.amazon.com.br/Canh%C3%A3o-Espuma-Snow-Lavadoras-WAP/dp/B088JVC1HF",
           "status": "Searching..."
+        },
+        {
+          "date": "2026-12-16 22:43:58",
+          "price_raw": "R$ 219.90",
+          "usd_price": 219.9,
+          "retailer": "Amazon Brasil",
+          "title": "Canh\u00e3o de Espuma WAP Snow Foam, M22 Pino 14, 1 Litro",
+          "link": "https://www.amazon.com.br/Canh%C3%A3o-Espuma-Snow-Lavadoras-WAP/dp/B088JVC1HF",
+          "status": "Searching..."
         }
       ],
       "profile": "fauzer"
@@ -3581,10 +3608,10 @@
       "required_brand": "",
       "allow_similar": false,
       "best_deal": {
-        "title": "Protetor Solar Algsun Corporal FPS 50 \u2013 Prote\u00e7\u00e3o UVA/UVB, Oil Free, Resistente \u00e0 \u00c1gua, Uso Profissional, 200 mL",
-        "price": 24.99,
-        "price_str": "R$ 24.99",
-        "link": "https://www.amazon.com.br/Protetor-Solar-Algsun-Corporal-FPS/dp/B0GQXNCBNM",
+        "title": "Protetor Solar Corporal OAZ, FPS 50, 200ml",
+        "price": 29.99,
+        "price_str": "R$ 29.99",
+        "link": "https://www.amazon.com.br/OAZ-PROTETOR-SOLAR-FPS-200ML/dp/B0BXV8P2FP",
         "source": "Amazon Brasil"
       },
       "deals": [
@@ -3623,13 +3650,22 @@
           "title": "Protetor Solar Algsun Corporal FPS 50 \u2013 Prote\u00e7\u00e3o UVA/UVB, Oil Free, Resistente \u00e0 \u00c1gua, Uso Profissional, 200 mL",
           "link": "https://www.amazon.com.br/Protetor-Solar-Algsun-Corporal-FPS/dp/B0GQXNCBNM",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-16 22:44:12",
+          "price_raw": "R$ 29.99",
+          "usd_price": 29.99,
+          "retailer": "Amazon Brasil",
+          "title": "Protetor Solar Corporal OAZ, FPS 50, 200ml",
+          "link": "https://www.amazon.com.br/OAZ-PROTETOR-SOLAR-FPS-200ML/dp/B0BXV8P2FP",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
     }
   },
   "usd_to_brl_rate": 5.15,
-  "last_search_time": "2026-12-16 17:45:50",
+  "last_search_time": "2026-12-16 22:43:11",
   "search_interval": "3h",
   "default_product": "snow-foam-wap-fw007847"
 }

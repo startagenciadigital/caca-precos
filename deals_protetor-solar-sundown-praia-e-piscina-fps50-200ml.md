@@ -6,3 +6,4 @@
 | 2026-12-15 12:14:04 | R$ 31.37 | Amazon Brasil | [NIVEA SUN Protetor Solar Protect &amp; Hidrata FPS 50 125ml, Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar Corporal e Facial](https://www.amazon.com.br/Protetor-Solar-Nivea-Light-Feeling/dp/B079VSCRZV) | TARGET MET! |
 | 2026-12-16 02:34:02 | R$ 28.70 | Amazon Brasil | [Anasol Protetor Solar FPS 30-120 g](https://www.amazon.com.br/Anasol-Protetor-Solar-FPS-30/dp/B0B1VRCZGZ) | TARGET MET! |
 | 2026-12-16 17:46:53 | R$ 24.99 | Amazon Brasil | [Protetor Solar Algsun Corporal FPS 50 – Proteção UVA/UVB, Oil Free, Resistente à Água, Uso Profissional, 200 mL](https://www.amazon.com.br/Protetor-Solar-Algsun-Corporal-FPS/dp/B0GQXNCBNM) | TARGET MET! |
+| 2026-12-16 22:44:12 | R$ 29.99 | Amazon Brasil | [Protetor Solar Corporal OAZ, FPS 50, 200ml](https://www.amazon.com.br/OAZ-PROTETOR-SOLAR-FPS-200ML/dp/B0BXV8P2FP) | TARGET MET! |
