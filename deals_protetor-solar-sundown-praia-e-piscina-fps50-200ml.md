@@ -9,3 +9,4 @@
 | 2026-12-16 22:44:12 | R$ 29.99 | Amazon Brasil | [Protetor Solar Corporal OAZ, FPS 50, 200ml](https://www.amazon.com.br/OAZ-PROTETOR-SOLAR-FPS-200ML/dp/B0BXV8P2FP) | TARGET MET! |
 | 2026-12-17 14:38:59 | R$ 18.90 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 30 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVP44D2N) | TARGET MET! |
 | 2026-12-17 21:12:05 | R$ 31.36 | Amazon Brasil | [NIVEA SUN Protetor Solar Protect &amp; Hidrata FPS 50 125ml, Alta Proteção UVA/UVB, Hidratação Prolongada, Rápida Absorção, Pantenol, Cuidado Solar Corporal e Facial](https://www.amazon.com.br/Protetor-Solar-Nivea-Light-Feeling/dp/B079VSCRZV) | TARGET MET! |
+| 2026-12-18 14:23:37 | R$ 18.90 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 30 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVP44D2N) | TARGET MET! |
