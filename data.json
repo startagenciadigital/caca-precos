@@ -2147,6 +2147,15 @@
           "title": "No items found",
           "link": "N/A",
           "status": "Searching..."
+        },
+        {
+          "date": "2026-12-21 17:46:35",
+          "price_raw": "N/A",
+          "usd_price": null,
+          "retailer": "None",
+          "title": "No items found",
+          "link": "N/A",
+          "status": "Searching..."
         }
       ],
       "profile": "fauzer"
@@ -2159,10 +2168,10 @@
       "required_brand": "Hollyland",
       "allow_similar": false,
       "best_deal": {
-        "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio",
+        "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio para iPhone/Android",
         "price": 270.75,
         "price_str": "R$ 270.75",
-        "link": "https://www.amazon.com.br/s?k=Hollyland+LARK+A2+Solo+%281TX+%2B+1+Receptor+USB-C%29+Mi",
+        "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-Microfone/dp/B0HBW24MKQ",
         "source": "Amazon Brasil"
       },
       "deals": [
@@ -3083,6 +3092,15 @@
           "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio",
           "link": "https://www.amazon.com.br/s?k=Hollyland+LARK+A2+Solo+%281TX+%2B+1+Receptor+USB-C%29+Mi",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-21 17:46:59",
+          "price_raw": "R$ 270.75",
+          "usd_price": 270.75,
+          "retailer": "Amazon Brasil",
+          "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio para iPhone/Android",
+          "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-Microfone/dp/B0HBW24MKQ",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
@@ -3866,6 +3884,15 @@
           "title": "Canh\u00e3o Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa",
           "link": "https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-21 17:47:14",
+          "price_raw": "R$ 94.90",
+          "usd_price": 94.9,
+          "retailer": "Amazon Brasil",
+          "title": "Canh\u00e3o Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa",
+          "link": "https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
@@ -4019,13 +4046,22 @@
           "title": "OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 30 125ml",
           "link": "https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVP44D2N",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-21 17:47:29",
+          "price_raw": "R$ 18.90",
+          "usd_price": 18.9,
+          "retailer": "Amazon Brasil",
+          "title": "OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 30 125ml",
+          "link": "https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVP44D2N",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
     }
   },
   "usd_to_brl_rate": 5.15,
-  "last_search_time": "2026-12-20 21:10:09",
+  "last_search_time": "2026-12-21 17:46:25",
   "search_interval": "3h",
   "default_product": "snow-foam-wap-fw007847"
 }
