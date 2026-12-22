@@ -105,3 +105,4 @@
 | 2026-12-20 17:30:53 | R$ 270.75 | Amazon Brasil | [Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio](https://www.amazon.com.br/Hollyland-LARK-A2-Solo-USB-C/dp/B0HJZJ9MQ3) | TARGET MET! |
 | 2026-12-20 21:10:43 | R$ 270.75 | Amazon Brasil | [Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio](https://www.amazon.com.br/s?k=Hollyland+LARK+A2+Solo+%281TX+%2B+1+Receptor+USB-C%29+Mi) | TARGET MET! |
 | 2026-12-21 17:46:59 | R$ 270.75 | Amazon Brasil | [Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio para iPhone/Android](https://www.amazon.com.br/Hollyland-LARK-A2-Solo-Microfone/dp/B0HBW24MKQ) | TARGET MET! |
+| 2026-12-21 23:32:56 | R$ 361.00 | Amazon Brasil | [Hollyland LARK A1 Mini Duo USB-C – Microfone Sem Fio Mini](https://www.amazon.com.br/Hollyland-LARK-Mini-Duo-USB-C/dp/B0H93PQ9ZM) | TARGET MET! |
