@@ -93,3 +93,4 @@
 | 2026-12-22 22:01:32 | N/A | None | No items found | Searching... |
 | 2026-12-23 15:39:05 | R$ 94.90 | Amazon Brasil | [Canhão Espuma Snow Foam Wap Extreme Turbo Ultra 2800 Aplicador Detergente Difusor Espuma Densa](https://www.amazon.com.br/Extreme-2800-Aplicador-Detergente-Difusor/dp/B0G62RTG16) | TARGET MET! |
 | 2026-12-23 22:09:55 | R$ 94.90 | Amazon Brasil | [Canhão Espuma Snow Foam Wap Extreme Turbo Ultra 2800 Aplicador Detergente Difusor Espuma Densa](https://www.amazon.com.br/Extreme-2800-Aplicador-Detergente-Difusor/dp/B0G62RTG16) | TARGET MET! |
+| 2026-12-24 15:17:41 | R$ 94.90 | Amazon Brasil | [Canhão Espuma Snow Foam Wap Extreme Turbo Ultra 2800 Aplicador Detergente Difusor Espuma Densa](https://www.amazon.com.br/Extreme-2800-Aplicador-Detergente-Difusor/dp/B0G62RTG16) | TARGET MET! |

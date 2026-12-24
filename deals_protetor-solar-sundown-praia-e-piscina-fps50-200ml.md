@@ -23,3 +23,4 @@
 | 2026-12-22 22:01:46 | N/A | None | No items found | Searching... |
 | 2026-12-23 15:39:19 | R$ 18.90 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 30 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVP44D2N) | TARGET MET! |
 | 2026-12-23 22:10:10 | R$ 18.90 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 30 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVP44D2N) | TARGET MET! |
+| 2026-12-24 15:17:55 | R$ 24.98 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 50 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVNQBQ98) | TARGET MET! |
