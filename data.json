@@ -2255,6 +2255,15 @@
           "title": "No items found",
           "link": "N/A",
           "status": "Searching..."
+        },
+        {
+          "date": "2026-12-27 14:46:48",
+          "price_raw": "N/A",
+          "usd_price": null,
+          "retailer": "None",
+          "title": "No items found",
+          "link": "N/A",
+          "status": "Searching..."
         }
       ],
       "profile": "fauzer"
@@ -2267,10 +2276,10 @@
       "required_brand": "Hollyland",
       "allow_similar": false,
       "best_deal": {
-        "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio",
-        "price": 257.21,
-        "price_str": "R$ 257.21",
-        "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-USB-C/dp/B0HJZJ9MQ3",
+        "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio para iPhone/Android",
+        "price": 270.75,
+        "price_str": "R$ 270.75",
+        "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-Microfone/dp/B0HBW24MKQ",
         "source": "Amazon Brasil"
       },
       "deals": [
@@ -3299,6 +3308,15 @@
           "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio",
           "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-USB-C/dp/B0HJZJ9MQ3",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-27 14:47:10",
+          "price_raw": "R$ 270.75",
+          "usd_price": 270.75,
+          "retailer": "Amazon Brasil",
+          "title": "Hollyland LARK A2 Solo (1TX + 1 Receptor USB-C) Microfone Sem Fio para iPhone/Android",
+          "link": "https://www.amazon.com.br/Hollyland-LARK-A2-Solo-Microfone/dp/B0HBW24MKQ",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
@@ -4190,6 +4208,15 @@
           "title": "Canh\u00e3o Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa",
           "link": "https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-27 14:47:25",
+          "price_raw": "R$ 94.90",
+          "usd_price": 94.9,
+          "retailer": "Amazon Brasil",
+          "title": "Canh\u00e3o Espuma Snow Foam Wap Silent Power Ultra 2800 Aplicador Detergente Difusor Espuma Densa",
+          "link": "https://www.amazon.com.br/Canh%C3%A3o-2800-Aplicador-Detergente-Difusor/dp/B0G633GB5W",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
@@ -4202,10 +4229,10 @@
       "required_brand": "",
       "allow_similar": false,
       "best_deal": {
-        "title": "Protetor Solar Algsun Fps30 Maxi 120ml - Prote\u00e7\u00e3o Uva/uvb",
-        "price": 19.99,
-        "price_str": "R$ 19.99",
-        "link": "https://www.amazon.com.br/sspa/click?ie=UTF8&amp;spc=MTo3NDk5MjQ4OTc5NDcwOTU6MTc5ODMzMDkyMDpzcF9idGY6MzAxNzc2OTgwMTk2MTAyOjowOjo&amp;url=%2FProtetor-Solar-Algsun-Fps30-120ml%2Fdp%2FB0D7771S8N%2Fref%3Dsr_1_55_sspa%3Fdib%3DeyJ2IjoiMSJ9.59Mt6lj_VTdDwlJTszCJAPLTW_EnAsxI5k49XxgLncY5KmPlRgRs_fsNhUagMENaM6x1jSzULM1V8xIlZcjFinQq4sY5CbDHZMQFWdY2rNt9NXxCeii5DpcTA4a-OEnFOCUXQKiBFyys-SwglTJKTGZ6_abfY1sMcwuPlQW8vbCwxY8DxCYy6-YZrnACnIWOwTT_Tj8cDv_U6eLg8YTbfNAOn4sBBuD5KIMOBQY7snguMD--74kZRumNWKYh4fsh04Z6RxT1j39I_ZA7EaBB33WWZpT08tkfv1cY05qPsQw.YsbeU5jXS33jHowXI5_um1qlq_1dS_8F1iSuvNqbWn0%26dib_tag%3Dse%26keywords%3DProtetor%2BSolar%2BSundown%2BPraia%2Be%2BPiscina%2BFPS50%2B200ml%26qid%3D1798330920%26sr%3D8-55-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1",
+        "title": "Protetor Solar Corporal OAZ, FPS 50, 200ml",
+        "price": 29.99,
+        "price_str": "R$ 29.99",
+        "link": "https://www.amazon.com.br/OAZ-PROTETOR-SOLAR-FPS-200ML/dp/B0BXV8P2FP",
         "source": "Amazon Brasil"
       },
       "deals": [
@@ -4451,13 +4478,22 @@
           "title": "Protetor Solar Algsun Fps30 Maxi 120ml - Prote\u00e7\u00e3o Uva/uvb",
           "link": "https://www.amazon.com.br/sspa/click?ie=UTF8&amp;spc=MTo3NDk5MjQ4OTc5NDcwOTU6MTc5ODMzMDkyMDpzcF9idGY6MzAxNzc2OTgwMTk2MTAyOjowOjo&amp;url=%2FProtetor-Solar-Algsun-Fps30-120ml%2Fdp%2FB0D7771S8N%2Fref%3Dsr_1_55_sspa%3Fdib%3DeyJ2IjoiMSJ9.59Mt6lj_VTdDwlJTszCJAPLTW_EnAsxI5k49XxgLncY5KmPlRgRs_fsNhUagMENaM6x1jSzULM1V8xIlZcjFinQq4sY5CbDHZMQFWdY2rNt9NXxCeii5DpcTA4a-OEnFOCUXQKiBFyys-SwglTJKTGZ6_abfY1sMcwuPlQW8vbCwxY8DxCYy6-YZrnACnIWOwTT_Tj8cDv_U6eLg8YTbfNAOn4sBBuD5KIMOBQY7snguMD--74kZRumNWKYh4fsh04Z6RxT1j39I_ZA7EaBB33WWZpT08tkfv1cY05qPsQw.YsbeU5jXS33jHowXI5_um1qlq_1dS_8F1iSuvNqbWn0%26dib_tag%3Dse%26keywords%3DProtetor%2BSolar%2BSundown%2BPraia%2Be%2BPiscina%2BFPS50%2B200ml%26qid%3D1798330920%26sr%3D8-55-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9idGY%26psc%3D1",
           "status": "TARGET MET!"
+        },
+        {
+          "date": "2026-12-27 14:47:40",
+          "price_raw": "R$ 29.99",
+          "usd_price": 29.99,
+          "retailer": "Amazon Brasil",
+          "title": "Protetor Solar Corporal OAZ, FPS 50, 200ml",
+          "link": "https://www.amazon.com.br/OAZ-PROTETOR-SOLAR-FPS-200ML/dp/B0BXV8P2FP",
+          "status": "TARGET MET!"
         }
       ],
       "profile": "fauzer"
     }
   },
   "usd_to_brl_rate": 5.15,
-  "last_search_time": "2026-12-26 21:21:02",
+  "last_search_time": "2026-12-27 14:46:37",
   "search_interval": "3h",
   "default_product": "snow-foam-wap-fw007847"
 }
