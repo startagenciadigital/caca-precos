@@ -37,3 +37,4 @@
 | 2026-12-30 16:01:29 | R$ 21.99 | Amazon Brasil | [Protetor Solar FPS 50 100g - Ricosol](https://www.amazon.com.br/s?k=Protetor+Solar+FPS+50+100g+-+Ricosol) | TARGET MET! |
 | 2026-12-30 22:31:01 | R$ 24.98 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 50 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVNQBQ98) | TARGET MET! |
 | 2026-12-31 16:30:30 | R$ 24.90 | Amazon Brasil | [OAZ Protetor Solar Corporal Aerossol FPS 30 200ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Aerossol-200ml/dp/B0CVNZYZBT) | TARGET MET! |
+| 2026-12-31 22:48:13 | R$ 24.98 | Amazon Brasil | [OAZ Protetor Solar Corporal Infantil Bob Esponja FPS 50 125ml](https://www.amazon.com.br/Protetor-Solar-Corporal-Infantil-Esponja/dp/B0CVNQBQ98) | TARGET MET! |
